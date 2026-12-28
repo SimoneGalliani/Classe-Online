@@ -179,6 +179,8 @@ Anche il menu ha sei stili, dal più compatto a quello a due colonne.
 
 <p><img src="immagini/stili-del-menu.webp" alt="I sei stili del menu: Capsula, Ariosa, A riquadri, Linea, Chiara e Due colonne" width="100%"></p>
 
+Gli stessi colori e lo stesso logo si ritrovano nella pagina di accesso, nelle e-mail e nella pagina che controlla gli attestati. Ogni organizzazione ha la sua piattaforma, con il suo indirizzo.
+
 La prima pagina cambia per chi studia, insegna o organizza: benvenuto, riquadri e collegamenti si scelgono per ogni ruolo.
 
 ## Privacy, sicurezza e aiuto
@@ -192,7 +194,7 @@ La prima pagina cambia per chi studia, insegna o organizza: benvenuto, riquadri 
 - **Documenti in ordine.** Privacy policy, cookie policy e altri documenti si scrivono nella piattaforma oppure si collegano dall’esterno.
 - **Accesso protetto.** Ognuno entra con le proprie credenziali. Per chi amministra ci sono controlli in più.
 - **File controllati.** I file caricati si controllano prima che siano disponibili.
-- **Copie di sicurezza.** I dati vengono copiati ogni notte, in forma cifrata.
+- **Copie di sicurezza.** I dati si copiano ogni notte, in forma cifrata. Una seconda copia resta in un altro luogo, e il ripristino è stato provato.
 - **Guide per ruolo.** Manuali con indice e schermate, dentro la piattaforma.
 
 ## Chi fa che cosa
@@ -215,7 +217,7 @@ Ogni persona vede solo le sezioni che le servono. Un docente può essere abilita
 
 ## Domande frequenti
 
-**Devo installare qualcosa?** No, basta un browser aggiornato. Per le aule LIVE si apre GoTo Meeting in una nuova scheda.
+**Devo installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. Per le aule LIVE si apre GoTo Meeting in una nuova scheda.
 
 **Posso studiare dal telefono?** Sì. Corsi, lezioni, quiz e aule funzionano anche da smartphone e tablet, con lo stesso account.
 
