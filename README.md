@@ -18,11 +18,12 @@ Classe Online è una piattaforma per organizzare la formazione. Riunisce in un s
 
 <a href="Presentazione-Classe-Online.pdf"><img src="immagini/presentazione.webp" alt="Quattro pagine della presentazione di Classe Online" width="100%"></a>
 
-**[Apri la presentazione in PDF](Presentazione-Classe-Online.pdf)**: 17 pagine con le schermate, divise per chi studia, chi insegna e chi organizza.
+**[Apri la presentazione in PDF](Presentazione-Classe-Online.pdf)**: 18 pagine con le schermate, divise per chi studia, chi insegna e chi organizza.
 
 ## Indice
 
 - [Come funziona, in breve](#come-funziona-in-breve)
+- [Il primo accesso](#il-primo-accesso)
 - [Chi studia](#chi-studia)
 - [Chi insegna e chi verifica](#chi-insegna-e-chi-verifica)
 - [Le aziende](#le-aziende)
@@ -40,6 +41,22 @@ Classe Online è una piattaforma per organizzare la formazione. Riunisce in un s
 3. Studia quando può, oppure entra in aula con il docente all’orario previsto.
 4. La piattaforma registra le presenze e mostra a che punto è.
 5. Completati i requisiti, l’attestato è pronto da scaricare.
+
+## Il primo accesso
+
+### Un tour di un minuto
+
+La prima volta che si entra, la piattaforma accompagna nelle pagine principali. Lo schermo si scurisce e resta in luce un solo comando: si preme quello e si va avanti. Così si impara facendo, senza leggere un manuale.
+
+<p><img src="immagini/tour.webp" alt="Il tour dello studente: la voce Corsi in luce e il riquadro che dice di premerla" width="100%"></p>
+
+Ogni ruolo ha il suo tour, da computer e da telefono. Si può saltare, si vede una volta sola e si rifà quando si vuole.
+
+### La guida, per argomento
+
+Le istruzioni sono divise in pochi argomenti, con nomi che dicono che cosa si fa: «Seguire una lezione», «Fare un quiz», «Scaricare un attestato». Una ricerca trova subito quello che serve. Le schermate sono numerate e ogni guida si scarica anche in PDF.
+
+<p><img src="immagini/guida.webp" alt="La prima pagina della guida, con gli argomenti e la ricerca" width="100%"></p>
 
 ## Chi studia
 
@@ -195,7 +212,7 @@ La prima pagina cambia per chi studia, insegna o organizza: benvenuto, riquadri 
 - **Accesso protetto.** Ognuno entra con le proprie credenziali. Per chi amministra ci sono controlli in più.
 - **File controllati.** I file caricati si controllano prima che siano disponibili.
 - **Copie di sicurezza.** I dati si copiano ogni notte, in forma cifrata. Una seconda copia resta in un altro luogo, e il ripristino è stato provato.
-- **Guide per ruolo.** Manuali con indice e schermate, dentro la piattaforma.
+- **Aiuto sempre a portata.** Un [tour al primo accesso](#il-primo-accesso) e una guida per ogni ruolo, dentro la piattaforma.
 
 ## Chi fa che cosa
 
@@ -230,6 +247,8 @@ Ogni persona vede solo le sezioni che le servono. Un docente può essere abilita
 **Alla chiusura della lezione compare «Riprova».** Manca la conferma del salvataggio. Premi **Riprova** prima di chiudere il browser.
 
 **Non vedo un video.** Forse arriva da un altro sito e non hai accettato i cookie. Il pulsante al posto del video spiega come mostrarlo.
+
+**È la prima volta che entro.** Parte un tour di un minuto. Se lo salti, lo ritrovi nella guida con **Rivedi il tour**.
 
 **Ho dimenticato la password.** Nella pagina di accesso c’è **Password dimenticata?**: arriva un’e-mail con il collegamento per sceglierne una nuova.
 
