@@ -159,6 +159,16 @@ La preparazione è guidata, in sei passi. Ci si può fermare e riprendere più t
 
 **Le aule si aprono sul servizio che usi già.** Si accende solo quello che serve. Con Zoom ogni persona entra con il suo link: nome ed e-mail sono già scritti.
 
+### Un corso LIVE da un modulo Excel
+
+I dati del corso li può scrivere chi lo organizza, anche senza un account. Riceve un modulo Excel, lo compila e lo rimanda.
+
+<p align="center"><img src="immagini/corso-da-excel.webp" alt="L’anteprima del corso letto dal modulo Excel, con i conti, una riga da sistemare, i docenti e la sala" width="720"></p>
+
+- **Un modulo semplice.** Un foglio per il corso, uno per i partecipanti. Accanto a ogni riga si legge subito se va bene o che cosa manca.
+- **Prima si controlla.** L’anteprima mostra lezioni, docenti e partecipanti, e gli errori con la loro riga. Nomi e codici fiscali si mettono in ordine da soli.
+- **Poi si conferma.** Il corso nasce in bozza con la sala, il calendario, i docenti e gli iscritti.
+
 <p align="center"><img src="immagini/servizi.webp" alt="I riquadri di GoTo Meeting e di Zoom, ognuno con il suo interruttore" width="720"></p>
 
 ### Percorsi, quiz e gradimento
