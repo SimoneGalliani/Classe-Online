@@ -10,7 +10,7 @@ Classe Online è una piattaforma per organizzare la formazione. Riunisce in un s
 |---|---|
 | **Per chi** | Enti di formazione e aziende che organizzano corsi, seguono le presenze e rilasciano attestati. |
 | **Corsi FAD** | Ognuno studia quando può. Le lezioni sono testi, video, PDF, contenuti interattivi SCORM e quiz. |
-| **Corsi LIVE** | Lezioni in aula virtuale con docenti, calendario e presenze. Le aule si collegano a GoTo Meeting. |
+| **Corsi LIVE** | Lezioni in aula virtuale con docenti, calendario e presenze. Le aule si aprono su GoTo Meeting o su Zoom. |
 | **Risultati** | Registri, report in PDF ed Excel, gradimento e attestati con codice QR. |
 | **Dove si usa** | Nel browser, da qualsiasi dispositivo. L’interfaccia è in italiano. |
 
@@ -18,7 +18,7 @@ Classe Online è una piattaforma per organizzare la formazione. Riunisce in un s
 
 <a href="Presentazione-Classe-Online.pdf"><img src="immagini/presentazione.webp" alt="Quattro pagine della presentazione di Classe Online" width="100%"></a>
 
-**[Apri la presentazione in PDF](Presentazione-Classe-Online.pdf)**: 18 pagine con le schermate, divise per chi studia, chi insegna e chi organizza.
+**[Apri la presentazione in PDF](Presentazione-Classe-Online.pdf)**: 19 pagine con le schermate, divise per chi studia, chi insegna e chi organizza.
 
 ## Indice
 
@@ -155,7 +155,11 @@ La preparazione è guidata, in sei passi. Ci si può fermare e riprendere più t
 
 - **Calendario.** Giornate, orari, docenti e aule. Se qualcosa cambia, si invia a tutti la versione aggiornata.
 - **Inviti e promemoria.** Docenti, studenti e uditori ricevono l’invito. I promemoria partono da soli.
-- **Presenze.** Con GoTo Meeting le presenze vengono associate agli iscritti e ai docenti. Il collegamento con Zoom è in prova.
+- **Presenze.** Con GoTo Meeting e Zoom le presenze vengono associate agli iscritti e ai docenti.
+
+**Le aule si aprono sul servizio che usi già.** Si accende solo quello che serve. Con Zoom ogni persona entra con il suo link: nome ed e-mail sono già scritti.
+
+<p align="center"><img src="immagini/servizi.webp" alt="I riquadri di GoTo Meeting e di Zoom, ognuno con il suo interruttore" width="720"></p>
 
 ### Percorsi, quiz e gradimento
 
@@ -234,7 +238,7 @@ Ogni persona vede solo le sezioni che le servono. Un docente può essere abilita
 
 ## Domande frequenti
 
-**Devo installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. Per le aule LIVE si apre GoTo Meeting in una nuova scheda.
+**Devo installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. Per le aule LIVE si apre GoTo Meeting o Zoom in una nuova scheda.
 
 **Posso studiare dal telefono?** Sì. Corsi, lezioni, quiz e aule funzionano anche da smartphone e tablet, con lo stesso account.
 
