@@ -155,7 +155,7 @@ La preparazione è guidata, in sei passi. Ci si può fermare e riprendere più t
 
 - **Calendario.** Giornate, orari, docenti e aule. Se qualcosa cambia, si invia a tutti la versione aggiornata.
 - **Inviti e promemoria.** Docenti, studenti e uditori ricevono l’invito. I promemoria partono da soli.
-- **Presenze.** Con GoTo Meeting le presenze vengono associate agli iscritti e ai docenti.
+- **Presenze.** Con GoTo Meeting le presenze vengono associate agli iscritti e ai docenti. Il collegamento con Zoom è in prova.
 
 ### Percorsi, quiz e gradimento
 
