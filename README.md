@@ -25,7 +25,7 @@ Le informazioni si scrivono una volta sola. Poi vanno avanti da sole, dalla prim
 
 <p align="center">
 <img src="immagini/automatico.webp" alt="Tu prepari il corso, al resto pensa ClasseOnline: niente nomi da ricopiare, niente presenze da contare a mano" width="400">
-<img src="immagini/automatico-passi.webp" alt="Cinque passi: il modulo Excel torna compilato, confermi e nasce il corso, partono i promemoria, arrivano le presenze, il registro è pronto" width="400">
+<img src="immagini/automatico-passi.webp" alt="Cinque passi: il modulo Excel torna compilato, confermi e nasce il corso, partono i promemoria, arrivano le presenze dall’aula, il registro è pronto" width="400">
 <img src="immagini/automatico-excel.webp" alt="Un foglio Excel diventa un corso: chi organizza riempie il modulo, la piattaforma controlla ogni riga e crea account, aula, calendario e iscrizioni" width="400">
 <img src="immagini/automatico-aule.webp" alt="Le aule nascono dal corso: GoTo Meeting e Zoom si collegano una volta. In Zoom ognuno ha il suo link, con il nome già scritto" width="400">
 <img src="immagini/automatico-presenze.webp" alt="Le presenze arrivano da sole: ogni quarto d’ora, sul nome giusto. Se qualcuno esce e rientra contano solo i minuti in aula" width="400">
@@ -88,7 +88,7 @@ Docenti e revisori vedono solo i corsi assegnati, con i materiali, i partecipant
 
 ## Le aule LIVE
 
-La lezione si tiene su GoTo Meeting o su Zoom. Al resto pensa la piattaforma.
+La lezione si tiene nell’aula video di ClasseOnline, su GoTo Meeting o su Zoom: si sceglie corso per corso. Al resto pensa la piattaforma.
 
 <p align="center">
 <img src="immagini/passo-1.webp" alt="1. Prepari il corso: date, docenti e aula, in sei passi" width="400">
@@ -101,6 +101,22 @@ La lezione si tiene su GoTo Meeting o su Zoom. Al resto pensa la piattaforma.
 <img src="immagini/live-calendario.webp" alt="Il calendario è uno solo: giorni, orari e docenti. Se qualcosa cambia, l’avviso parte per tutti" width="400">
 <img src="immagini/live-uditori.webp" alt="Anche chi non ha un account: uditori e ospiti ricevono un collegamento personale, che si può ritirare quando si vuole" width="400">
 </p>
+
+### L’aula video, dentro la piattaforma
+
+La lezione si apre nella stessa pagina del corso, con il tuo logo. Nessun programma in più, nessun altro account: si entra con un pulsante.
+
+<p align="center"><img src="immagini/aula-video.webp" alt="Una lezione nell’aula video: il docente condivide una diapositiva dal computer, una studentessa la segue dal telefono" width="100%"></p>
+
+<p align="center">
+<img src="immagini/aula-docente.webp" alt="Il docente vede tutti: chi c’è, chi ha alzato la mano e chi non è ancora entrato" width="400">
+<img src="immagini/aula-presenze.webp" alt="Il tempo si misura da solo, minuto per minuto e già sul nome giusto: non c’è niente da abbinare" width="400">
+</p>
+
+- **Tutto in una pagina.** Webcam, schermo condiviso, chat e mani alzate, dal computer e dal telefono.
+- **Si comincia con il docente.** Chi arriva prima aspetta ed entra da solo.
+- **Il registro è pronto a fine lezione.** Entrata, uscita e minuti di ognuno, senza abbinare nomi.
+- **Un servizio in più, solo se serve.** L’aula video si aggiunge alla piattaforma e ha costi separati. Si usa al posto di GoTo Meeting e Zoom, oppure insieme a loro.
 
 ## Per chi organizza
 
@@ -126,7 +142,7 @@ Ogni organizzazione ha il suo sito, con il suo indirizzo, il suo logo e i suoi d
 ## Solida e provata
 
 <p align="center">
-<img src="immagini/numero-prove.webp" alt="52 percorsi provati nel browser prima di ogni aggiornamento" width="400">
+<img src="immagini/numero-prove.webp" alt="53 percorsi provati nel browser prima di ogni aggiornamento" width="400">
 <img src="immagini/numero-copie.webp" alt="2 copie cifrate dei dati ogni notte, in due luoghi diversi" width="400">
 <img src="immagini/numero-ruoli.webp" alt="6 ruoli, ognuno con le pagine che gli servono" width="400">
 <img src="immagini/numero-temi.webp" alt="10 temi pronti e sei stili di menu, da ritoccare" width="400">
@@ -185,9 +201,11 @@ Un docente può essere anche studente, con lo stesso account.
 
 **Per chi è?** Per enti di formazione e aziende che gestiscono la formazione finanziata, con presenze da documentare e attestati da rilasciare.
 
-**Bisogna installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. Per le aule LIVE si apre GoTo Meeting o Zoom in una nuova scheda.
+**Bisogna installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. L’aula video si apre nella stessa pagina, GoTo Meeting e Zoom in una nuova scheda.
 
 **Posso usare i corsi che ho già?** Sì. Vanno bene pacchetti SCORM, video, PDF e testi.
+
+**Devo avere GoTo Meeting o Zoom per le lezioni in diretta?** No. C’è anche l’aula video di ClasseOnline, che si apre dentro la piattaforma. È un servizio aggiuntivo, con costi separati.
 
 **Si collega ai programmi che uso già?** Sì. GoTo Meeting e Zoom per le aule, FirmaLOM per inviti e promemoria dedicati. Un gestionale può mandare i corsi LIVE già compilati.
 
@@ -195,7 +213,7 @@ Un docente può essere anche studente, con lo stesso account.
 
 **Quante persone possono studiare insieme?** Dipende dalla potenza che si sceglie, e si può aumentare quando serve.
 
-**Quanto costa?** Dipende da quante persone la usano nello stesso momento: il preventivo si fa su misura.
+**Quanto costa?** Dipende da quante persone la usano nello stesso momento: il preventivo si fa su misura. L’aula video ha un costo a parte.
 
 <details>
 <summary><b>Usi già la piattaforma? Le risposte più cercate</b></summary>
