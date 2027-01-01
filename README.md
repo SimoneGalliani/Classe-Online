@@ -1,236 +1,167 @@
-# Classe Online
+<p align="center"><img src="immagini/copertina.webp" alt="ClasseOnline: corsi online e aule LIVE in un solo posto. La piattaforma LMS per la formazione finanziata, sul computer e sul telefono." width="100%"></p>
 
-Classe Online è una piattaforma per organizzare la formazione. Riunisce in un solo posto i corsi, le persone iscritte, le presenze e gli attestati. Si usa dal browser, da computer, tablet e smartphone, e porta il marchio di chi la adotta.
+<h1 align="center">La piattaforma LMS per la formazione finanziata</h1>
 
-<p align="center"><img src="immagini/copertina.webp" alt="Una lezione interattiva sul computer e la panoramica dello studente sullo smartphone" width="100%"></p>
+<p align="center"><b>ClasseOnline</b> riunisce corsi, lezioni in diretta, presenze e attestati in un solo sito, con il tuo logo.<br>Il lavoro ripetitivo lo fa da sola: dal foglio Excel al registro, senza riscrivere nulla.</p>
 
-> Le schermate sono della piattaforma vera. Persone, aziende e corsi mostrati sono inventati.
+<p align="center">
+<a href="Presentazione-ClasseOnline.pdf"><img src="immagini/bottone-presentazione.webp" alt="Guarda la presentazione in PDF" width="262"></a>
+</p>
 
-| | |
-|---|---|
-| **Per chi** | Enti di formazione e aziende che organizzano corsi, seguono le presenze e rilasciano attestati. |
-| **Corsi FAD** | Ognuno studia quando può. Le lezioni sono testi, video, PDF, contenuti interattivi SCORM e quiz. |
-| **Corsi LIVE** | Lezioni in aula virtuale con docenti, calendario e presenze. Le aule si aprono su GoTo Meeting o su Zoom. |
-| **Risultati** | Registri, report in PDF ed Excel, gradimento e attestati con codice QR. |
-| **Dove si usa** | Nel browser, da qualsiasi dispositivo. L’interfaccia è in italiano. |
+<br>
 
-## La presentazione
+<p align="center">
+<img src="immagini/punto-corsi.webp" alt="Corsi quando vuoi: lezioni, video e quiz da seguire con i propri tempi" width="270">
+<img src="immagini/punto-live.webp" alt="Aule LIVE: lezioni in diretta con docenti, inviti e presenze" width="270">
+<img src="immagini/punto-registri.webp" alt="Registri pronti: ingressi, uscite e durata per la rendicontazione, in PDF ed Excel" width="270">
+<img src="immagini/punto-attestati.webp" alt="Attestati in PDF, con un codice QR per controllarli" width="270">
+<img src="immagini/punto-aziende.webp" alt="Spazio per le aziende: ogni azienda vede solo le proprie persone" width="270">
+<img src="immagini/punto-marchio.webp" alt="Il tuo marchio: logo, colori e indirizzo sono i tuoi" width="270">
+</p>
 
-<a href="Presentazione-Classe-Online.pdf"><img src="immagini/presentazione.webp" alt="Quattro pagine della presentazione di Classe Online" width="100%"></a>
+## Dal foglio Excel al registro, senza riscrivere nulla
 
-**[Apri la presentazione in PDF](Presentazione-Classe-Online.pdf)**: 19 pagine con le schermate, divise per chi studia, chi insegna e chi organizza.
+Le informazioni si scrivono una volta sola. Poi vanno avanti da sole, dalla prima e-mail al registro delle presenze.
 
-## Indice
+<p align="center">
+<img src="immagini/automatico.webp" alt="Tu prepari il corso, al resto pensa ClasseOnline: niente nomi da ricopiare, niente presenze da contare a mano" width="400">
+<img src="immagini/automatico-passi.webp" alt="Cinque passi: il modulo Excel torna compilato, confermi e nasce il corso, partono i promemoria, arrivano le presenze, il registro è pronto" width="400">
+<img src="immagini/automatico-excel.webp" alt="Un foglio Excel diventa un corso: chi organizza riempie il modulo, la piattaforma controlla ogni riga e crea account, aula, calendario e iscrizioni" width="400">
+<img src="immagini/automatico-aule.webp" alt="Le aule nascono dal corso: GoTo Meeting e Zoom si collegano una volta. In Zoom ognuno ha il suo link, con il nome già scritto" width="400">
+<img src="immagini/automatico-presenze.webp" alt="Le presenze arrivano da sole: ogni quarto d’ora, sul nome giusto. Se qualcuno esce e rientra contano solo i minuti in aula" width="400">
+<img src="immagini/automatico-promemoria.webp" alt="Fino a quattro promemoria per ogni lezione LIVE, da sette giorni a cinque minuti prima, a studenti, docenti e uditori" width="400">
+</p>
 
-- [Come funziona, in breve](#come-funziona-in-breve)
-- [Il primo accesso](#il-primo-accesso)
-- [Chi studia](#chi-studia)
-- [Chi insegna e chi verifica](#chi-insegna-e-chi-verifica)
-- [Le aziende](#le-aziende)
-- [Chi organizza](#chi-organizza)
-- [Registri, report e attestati](#registri-report-e-attestati)
-- [Il marchio dell’organizzazione](#il-marchio-dellorganizzazione)
-- [Privacy, sicurezza e aiuto](#privacy-sicurezza-e-aiuto)
-- [Chi fa che cosa](#chi-fa-che-cosa)
-- [Domande frequenti](#domande-frequenti)
+- **Pronta per la rendicontazione.** Ogni corso può avere il suo fondo o la sua autorizzazione. I registri riportano ingressi, uscite e minuti, arrotondati per difetto.
+- **Servizi esterni con un interruttore.** GoTo Meeting, Zoom e FirmaLOM si accendono solo quando servono.
+- **Corsi dal gestionale.** Un gestionale può mandare i corsi LIVE già compilati: arrivano in bozza, si rivedono e si creano.
+- **Nomi e indirizzi in ordine.** Maiuscole, spazi ed e-mail si sistemano da soli. Le righe sbagliate sono indicate una per una.
+- **Senza doppioni.** Se un passaggio si ferma si riprende da lì.
 
-## Come funziona, in breve
+## Meno clic per chi amministra
 
-1. Chi organizza prepara il corso e lo pubblica quando è pronto.
-2. Ogni persona iscritta trova il corso nella propria pagina.
-3. Studia quando può, oppure entra in aula con il docente all’orario previsto.
-4. La piattaforma registra le presenze e mostra a che punto è.
-5. Completati i requisiti, l’attestato è pronto da scaricare.
+Il lavoro grosso si fa in una volta sola.
 
-## Il primo accesso
+<p align="center">
+<img src="immagini/veloce-scorm.webp" alt="Fino a 100 pacchetti SCORM caricati insieme, con titoli e ordine da Excel" width="400">
+<img src="immagini/veloce-lezioni.webp" alt="Fino a 50 lezioni messe in calendario con un solo foglio" width="400">
+<img src="immagini/veloce-persone.webp" alt="Fino a 500 partecipanti in un modulo: chi non ha un account lo riceve" width="400">
+<img src="immagini/veloce-attestati.webp" alt="Fino a 1.000 attestati scaricati in un solo file" width="400">
+</p>
 
-### Un tour di un minuto
+- **Un’azienda intera insieme.** Si filtra, si scelgono tutti i risultati e si iscrivono con una conferma.
+- **Prima di pubblicare dice che cosa manca.** Lezioni, aula, categoria e docente.
+- **Report già pronti.** Filtri e colonne si salvano una volta e si riusano.
+- **Le lezioni si riusano.** Una sezione intera si copia da un corso all’altro.
 
-La prima volta che si entra, la piattaforma accompagna nelle pagine principali. Lo schermo si scurisce e resta in luce un solo comando: si preme quello e si va avanti. Così si impara facendo, senza leggere un manuale.
+## Dal primo accesso all’attestato
 
-<p><img src="immagini/tour.webp" alt="Il tour dello studente: la voce Corsi in luce e il riquadro che dice di premerla" width="100%"></p>
+<p align="center"><img src="immagini/giro.webp" alt="Il percorso di chi studia, in cinque passi: entra, riprende la lezione, studia, fa il quiz e scarica l’attestato" width="100%"></p>
 
-Ogni ruolo ha il suo tour, da computer e da telefono. Si può saltare, si vede una volta sola e si rifà quando si vuole.
+> Le schermate sono della piattaforma vera, qualche riquadro è un disegno. Persone, aziende e corsi mostrati sono inventati.
 
-### La guida, per argomento
+## Per chi studia
 
-Le istruzioni sono divise in pochi argomenti, con nomi che dicono che cosa si fa: «Seguire una lezione», «Fare un quiz», «Scaricare un attestato». Una ricerca trova subito quello che serve. Le schermate sono numerate e ogni guida si scarica anche in PDF.
+I corsi si seguono dal computer, dal tablet o dal telefono, senza installare nulla. Si comincia su uno e si continua sull’altro.
 
-<p><img src="immagini/guida.webp" alt="La prima pagina della guida, con gli argomenti e la ricerca" width="100%"></p>
+<p align="center"><img src="immagini/dispositivi.webp" alt="I corsi di uno studente sul computer e la sua pagina iniziale sul telefono" width="100%"></p>
 
-## Chi studia
+<p align="center">
+<img src="immagini/studia-riprendere.webp" alt="Si riparte da dove si era: appena si entra c’è la lezione da continuare, con il tempo che manca" width="400">
+<img src="immagini/studia-lezione.webp" alt="Lezioni da provare: testi, video, PDF e attività SCORM. Si risponde e si vede subito se è giusto" width="400">
+<img src="immagini/studia-quiz.webp" alt="Quiz chiari: una domanda alla volta. Quanto serve per superarlo è scritto all’inizio" width="400">
+<img src="immagini/studia-attestato.webp" alt="L’attestato è pronto: si scarica in PDF e con il codice QR chiunque può controllare che sia valido" width="400">
+</p>
 
-### Riprendere da dove si era arrivati
+- **Il tempo di studio è al sicuro.** Alla chiusura arriva la conferma del salvataggio. Se cade la connessione, la piattaforma riprova.
+- **Percorsi formativi.** Più corsi in ordine, con l’avanzamento complessivo e il prossimo passo.
+- **Si legge come si preferisce.** Tema chiaro o scuro, e contrasto alto.
 
-All’ingresso c’è il corso da continuare, con la prossima lezione e il tempo che manca. Un clic e si riprende. Sotto ci sono gli altri corsi, gli incontri LIVE e gli attestati.
+## Per chi insegna
 
-<p><img src="immagini/studente-panoramica.webp" alt="Panoramica dello studente con il corso da riprendere" width="100%"></p>
+<p align="center">
+<img src="immagini/insegna-docente.webp" alt="La prossima lezione, subito: orario, iscritti e pulsante per aprire l’aula sono nella prima pagina" width="400">
+<img src="immagini/insegna-agenda.webp" alt="L’agenda è già in ordine: docenti e revisori trovano solo i corsi che seguono, dal più vicino" width="400">
+</p>
 
-### Trovare i propri corsi
+Docenti e revisori vedono solo i corsi assegnati, con i materiali, i partecipanti e i registri delle proprie lezioni.
 
-L’elenco mette prima i corsi in corso, poi quelli da iniziare, da sbloccare e completati. Si può cercare un corso per titolo o vedere solo i corsi FAD o LIVE.
+## Le aule LIVE
 
-<p><img src="immagini/studente-corsi.webp" alt="Elenco dei corsi dello studente diviso in gruppi" width="100%"></p>
+La lezione si tiene su GoTo Meeting o su Zoom. Al resto pensa la piattaforma.
 
-### Seguire una lezione
+<p align="center">
+<img src="immagini/passo-1.webp" alt="1. Prepari il corso: date, docenti e aula, in sei passi" width="400">
+<img src="immagini/passo-2.webp" alt="2. Parte l’invito: ognuno riceve il suo, poi i promemoria" width="400">
+<img src="immagini/passo-3.webp" alt="3. Si entra con un pulsante: niente codici da copiare" width="400">
+<img src="immagini/passo-4.webp" alt="4. Le presenze sono fatte: arrivano dall’aula e finiscono nei registri" width="400">
+</p>
 
-Accanto alla lezione c’è il programma del corso, con le attività completate, quella in corso e quelle da sbloccare.
+<p align="center">
+<img src="immagini/live-calendario.webp" alt="Il calendario è uno solo: giorni, orari e docenti. Se qualcosa cambia, l’avviso parte per tutti" width="400">
+<img src="immagini/live-uditori.webp" alt="Anche chi non ha un account: uditori e ospiti ricevono un collegamento personale, che si può ritirare quando si vuole" width="400">
+</p>
 
-<p><img src="immagini/studente-lezione.webp" alt="Lezione interattiva aperta accanto al programma del corso" width="100%"></p>
+## Per chi organizza
 
-- **Si riparte dal punto giusto.** Se il contenuto lo prevede, la lezione riprende dall’ultimo punto salvato.
-- **Il tempo è al sicuro.** Alla chiusura arriva la conferma del salvataggio. Se cade la connessione, la piattaforma riprova.
-- **Una sessione alla volta.** Chi entra da un altro dispositivo può chiudere la sessione che era aperta.
-- **Nei momenti di punta si entra in ordine.** La lezione si apre da sola quando arriva il proprio turno. L’attesa non conta come studio.
-
-### Quiz e aule LIVE
-
-<table>
-<tr><th width="50%">Quiz</th><th width="50%">Aula LIVE</th></tr>
-<tr><td valign="top"><img src="immagini/studente-quiz.webp" alt="Domanda di un quiz finale con quattro risposte" width="100%"></td><td valign="top"><img src="immagini/studente-aula-live.webp" alt="Aula LIVE con il pulsante per partecipare e il calendario" width="100%"></td></tr>
-<tr><td valign="top">Una domanda alla volta, a scelta singola, multipla oppure vero o falso. La soglia da superare è scritta all’inizio.</td><td valign="top">Il pulsante per partecipare, il calendario delle lezioni e il nome del docente. La stessa pagina accompagna tutto il corso.</td></tr>
-</table>
-
-### Percorsi e attestati
-
-<table>
-<tr><th width="50%">Percorso formativo</th><th width="50%">Attestato</th></tr>
-<tr><td valign="top"><img src="immagini/studente-percorso.webp" alt="Avanzamento di un percorso formativo di tre corsi" width="100%"></td><td valign="top"><img src="immagini/attestato.webp" alt="Attestato di frequenza di esempio con codice QR" width="100%"></td></tr>
-<tr><td valign="top">Più corsi insieme, con l’avanzamento complessivo e il prossimo passo. Quando c’è un ordine, un corso si sblocca dopo il precedente.</td><td valign="top">Si scarica in PDF quando i requisiti sono completi. Con il codice QR chiunque può controllare se è valido.</td></tr>
-</table>
-
-### Dallo smartphone
-
-Corsi, lezioni, quiz e aule si usano anche dal telefono. Le sezioni principali restano in basso, a portata di pollice.
-
-<p><img src="immagini/smartphone.webp" alt="Elenco dei corsi, lezione interattiva e quiz su smartphone" width="100%"></p>
-
-### Leggere come si preferisce
-
-Ogni persona sceglie il tema chiaro o scuro e può attivare il contrasto alto.
-
-<p><img src="immagini/tema-scuro.webp" alt="Panoramica dello studente con il tema scuro" width="100%"></p>
-
-## Chi insegna e chi verifica
-
-Docenti e revisori entrano nel proprio spazio e vedono solo i corsi assegnati.
-
-<table>
-<tr><th width="50%">Docente</th><th width="50%">Revisore</th></tr>
-<tr><td valign="top"><img src="immagini/docente-panoramica.webp" alt="Panoramica del docente con la prossima lezione" width="100%"></td><td valign="top"><img src="immagini/revisore-agenda.webp" alt="Agenda delle lezioni del revisore" width="100%"></td></tr>
-<tr><td valign="top">La prossima lezione, l’orario, gli iscritti e l’aula sono nella prima pagina. Da qui apre i corsi, i materiali e i registri delle proprie lezioni.</td><td valign="top">L’agenda ordina i corsi in svolgimento, in arrivo e conclusi. Entra nelle aule assegnate e consulta i materiali in sola lettura.</td></tr>
-</table>
-
-## Le aziende
-
-Il referente di un’azienda vede solo le persone della propria azienda, con avanzamento, registri e attestati. Può anche assegnare i percorsi già pronti.
-
-<p><img src="immagini/azienda-panoramica.webp" alt="Panoramica di un’azienda con gli studenti da seguire" width="100%"></p>
-
-- **Chi seguire per primo.** Corsi da iniziare, corsi da completare e persone ferme da giorni.
-- **Scadenze in vista.** La panoramica conta gli attestati scaduti e quelli da rinnovare.
-- **Uno spazio su misura.** Logo, colori e orari di accesso possono essere quelli dell’azienda.
-
-## Chi organizza
-
-Dalla panoramica si raggiungono le attività di ogni giorno: i corsi, le iscrizioni, le aziende, i report e gli attestati.
-
-<p><img src="immagini/organizzazione-panoramica.webp" alt="Panoramica di chi organizza la formazione, con i numeri della piattaforma" width="100%"></p>
-
-### Costruire un corso
-
-Il corso nasce in bozza e si pubblica quando è pronto. Il programma è fatto di sezioni, lezioni e quiz.
-
-<p align="center"><img src="immagini/programma-del-corso.webp" alt="Sezioni e lezioni di un corso" width="720"></p>
+<p align="center">
+<img src="immagini/organizza-corso.webp" alt="Il corso si costruisce a pezzi: sezioni, lezioni e quiz da ordinare. Nasce in bozza e si pubblica quando è pronto" width="400">
+<img src="immagini/organizza-gradimento.webp" alt="Che cosa ne pensano: voti, scelte e commenti di ogni questionario, già riuniti. Può essere anonimo" width="400">
+<img src="immagini/organizza-registri.webp" alt="Registri pronti: ingresso, uscita e durata di ogni sessione, in PDF ed Excel per la rendicontazione" width="400">
+<img src="immagini/organizza-aziende.webp" alt="Ogni azienda vede le sue persone: il referente sa subito chi deve iniziare, chi è fermo e quali attestati scadono" width="400">
+</p>
 
 - **Regole di completamento.** Un tempo minimo per la lezione, un quiz da superare, un periodo di disponibilità.
-- **Catalogo ordinato.** Copertine, categorie e ricerca.
-- **Docenti e revisori.** Ogni corso ha i suoi, e ognuno trova i corsi nella propria pagina.
+- **Quiz e questionari.** Le domande si preparano una volta e si riusano in più corsi. Il gradimento può essere anonimo.
+- **Inviti e promemoria.** Con una conferma l’invito arriva a tutti, con i tuoi testi. I promemoria partono da soli.
+- **Attestati.** Testi, logo, firma, sfondo e scadenza seguono l’immagine di chi li rilascia.
+- **Ogni azienda a modo suo.** Logo, colori, orari di accesso e nomi dei corsi si scelgono azienda per azienda.
 
-### Preparare un corso LIVE
+## Con il tuo marchio
 
-La preparazione è guidata, in sei passi. Ci si può fermare e riprendere più tardi.
+<p align="center"><img src="immagini/marchio.webp" alt="La stessa pagina con il logo e i colori di tre organizzazioni diverse" width="100%"></p>
 
-<p align="center"><img src="immagini/corso-live.webp" alt="I sei passi per preparare un corso LIVE: dati, sessioni, calendario, uditori, gradimento e inviti" width="720"></p>
+Ogni organizzazione ha il suo sito, con il suo indirizzo, il suo logo e i suoi dati, separati da quelli degli altri. Gli stessi colori si ritrovano nella pagina di accesso, nelle e-mail e negli attestati. Ci sono dieci temi pronti e sei stili di menu: si sceglie guardando subito il risultato.
 
-- **Calendario.** Giornate, orari, docenti e aule. Se qualcosa cambia, si invia a tutti la versione aggiornata.
-- **Inviti e promemoria.** Docenti, studenti e uditori ricevono l’invito. I promemoria partono da soli.
-- **Presenze.** Con GoTo Meeting e Zoom le presenze vengono associate agli iscritti e ai docenti.
+## Solida e provata
 
-**Le aule si aprono sul servizio che usi già.** Si accende solo quello che serve. Con Zoom ogni persona entra con il suo link: nome ed e-mail sono già scritti.
+<p align="center">
+<img src="immagini/numero-prove.webp" alt="52 percorsi provati nel browser prima di ogni aggiornamento" width="400">
+<img src="immagini/numero-copie.webp" alt="2 copie cifrate dei dati ogni notte, in due luoghi diversi" width="400">
+<img src="immagini/numero-ruoli.webp" alt="6 ruoli, ognuno con le pagine che gli servono" width="400">
+<img src="immagini/numero-temi.webp" alt="10 temi pronti e sei stili di menu, da ritoccare" width="400">
+</p>
 
-### Un corso LIVE da un modulo Excel
+- **Accesso protetto.** Ognuno entra con le proprie credenziali e vede solo quello che gli serve. Per chi amministra ci sono controlli in più.
+- **Privacy.** Il banner dei cookie è incluso e le informative si scrivono nella piattaforma. Senza consenso, i video di altri siti restano nascosti.
+- **File controllati.** Quello che si carica viene controllato prima di essere disponibile.
+- **Nei momenti di punta si entra in ordine.** La lezione si apre da sola quando arriva il proprio turno.
 
-I dati del corso li può scrivere chi lo organizza, anche senza un account. Riceve un modulo Excel, lo compila e lo rimanda.
+## Facile dal primo giorno
 
-<p align="center"><img src="immagini/corso-da-excel.webp" alt="L’anteprima del corso letto dal modulo Excel, con i conti, una riga da sistemare, i docenti e la sala" width="720"></p>
+<p align="center">
+<img src="immagini/aiuto-tour.webp" alt="Un tour di un minuto: la prima volta la piattaforma mostra che cosa premere" width="400">
+<img src="immagini/aiuto-guida.webp" alt="La guida giusta per ognuno: poche voci con nomi chiari, da cercare e da scaricare in PDF" width="400">
+</p>
 
-- **Un modulo semplice.** Un foglio per il corso, uno per i partecipanti. Accanto a ogni riga si legge subito se va bene o che cosa manca.
-- **Prima si controlla.** L’anteprima mostra lezioni, docenti e partecipanti, e gli errori con la loro riga. Nomi e codici fiscali si mettono in ordine da soli.
-- **Poi si conferma.** Il corso nasce in bozza con la sala, il calendario, i docenti e gli iscritti.
+<details>
+<summary><b>Altre schermate</b></summary>
+<br>
+<p align="center">
+<img src="immagini/schermo-organizza.webp" alt="La pagina iniziale di chi organizza la formazione" width="400">
+<img src="immagini/schermo-percorso.webp" alt="Un percorso formativo di tre corsi, con l’avanzamento" width="400">
+<img src="immagini/schermo-gradimento.webp" alt="I risultati di un questionario di gradimento" width="400">
+<img src="immagini/schermo-aula.webp" alt="L’aula LIVE di un corso, con il calendario delle lezioni" width="400">
+<img src="immagini/schermo-azienda.webp" alt="La pagina di un’azienda, con le persone da seguire" width="400">
+<img src="immagini/schermo-scuro.webp" alt="La pagina dello studente con il tema scuro" width="400">
+</p>
+</details>
 
-<p align="center"><img src="immagini/servizi.webp" alt="I riquadri di GoTo Meeting e di Zoom, ognuno con il suo interruttore" width="720"></p>
+<details>
+<summary><b>Chi fa che cosa</b></summary>
+<br>
 
-### Percorsi, quiz e gradimento
-
-**Percorsi.** Riuniscono più corsi in ordine e si assegnano a persone o aziende.
-
-**Quiz.** Le domande si raccolgono in panieri e si riusano in più quiz, intermedi o finali.
-
-**Gradimento.** I questionari raccolgono valutazioni da 1 a 5, scelte singole e commenti. Si preparano una volta e si usano in più corsi. Possono essere anonimi, facoltativi oppure necessari per avere l’attestato.
-
-<p align="center"><img src="immagini/gradimento.webp" alt="Risultati di un questionario di gradimento anonimo" width="820"></p>
-
-### Avvisi e comunicazioni
-
-Ogni persona trova inviti, aggiornamenti e novità sui corsi in un unico elenco di notifiche. Le e-mail accompagnano il primo accesso, le iscrizioni, gli inviti alle aule e i promemoria, con testi da personalizzare.
-
-## Registri, report e attestati
-
-Ogni sessione di studio e ogni lezione LIVE ha un ingresso, un’uscita e una durata. I report si filtrano per corso, azienda, persona e periodo.
-
-<p><img src="immagini/registro.webp" alt="Registro delle sessioni con ingresso, uscita e durata" width="100%"></p>
-
-- **Le colonne che servono.** Si scelgono, si ordinano e si salvano per la volta dopo.
-- **PDF ed Excel.** L’anteprima mostra il risultato prima dello scaricamento.
-- **Anche i quiz.** Tentativi, punteggi ed esiti hanno il loro report.
-- **Attestati.** Testi, logo, firma e sfondo seguono l’immagine dell’organizzazione. Si può indicare una scadenza.
-
-## Il marchio dell’organizzazione
-
-Nome, logo, colori, menu e pagina di accesso si scelgono dalle impostazioni, guardando subito il risultato.
-
-<table>
-<tr><th width="50%">Pagina di accesso</th><th width="50%">Temi pronti</th></tr>
-<tr><td valign="top"><img src="immagini/pagina-di-accesso.webp" alt="Pagina di accesso con logo e colori dell’organizzazione" width="100%"></td><td valign="top"><img src="immagini/temi.webp" alt="Scelta tra i temi pronti" width="100%"></td></tr>
-<tr><td valign="top">Immagine, testi e collegamenti sono quelli dell’organizzazione.</td><td valign="top">Dieci temi da cui partire, con colori, carattere e angoli da regolare. Un controllo segnala gli abbinamenti poco leggibili.</td></tr>
-</table>
-
-Anche il menu ha sei stili, dal più compatto a quello a due colonne.
-
-<p><img src="immagini/stili-del-menu.webp" alt="I sei stili del menu: Capsula, Ariosa, A riquadri, Linea, Chiara e Due colonne" width="100%"></p>
-
-Gli stessi colori e lo stesso logo si ritrovano nella pagina di accesso, nelle e-mail e nella pagina che controlla gli attestati. Ogni organizzazione ha la sua piattaforma, con il suo indirizzo.
-
-La prima pagina cambia per chi studia, insegna o organizza: benvenuto, riquadri e collegamenti si scelgono per ogni ruolo.
-
-## Privacy, sicurezza e aiuto
-
-<table>
-<tr><th width="50%">I cookie li sceglie ogni persona</th><th width="50%">Se manca il consenso</th></tr>
-<tr><td valign="top"><img src="immagini/banner-cookie.webp" alt="Banner dei cookie con Accetta tutti, Rifiuta e Preferenze" width="100%"></td><td valign="top"><img src="immagini/contenuto-esterno.webp" alt="Un video di un altro sito nascosto in attesa del consenso" width="100%"></td></tr>
-<tr><td valign="top">Il banner è incluso. Si può accettare, rifiutare e cambiare idea quando si vuole.</td><td valign="top">Video e pagine di altri siti restano nascosti. Al loro posto c’è una spiegazione, con il pulsante per mostrarli.</td></tr>
-</table>
-
-- **Documenti in ordine.** Privacy policy, cookie policy e altri documenti si scrivono nella piattaforma oppure si collegano dall’esterno.
-- **Accesso protetto.** Ognuno entra con le proprie credenziali. Per chi amministra ci sono controlli in più.
-- **File controllati.** I file caricati si controllano prima che siano disponibili.
-- **Copie di sicurezza.** I dati si copiano ogni notte, in forma cifrata. Una seconda copia resta in un altro luogo, e il ripristino è stato provato.
-- **Aiuto sempre a portata.** Un [tour al primo accesso](#il-primo-accesso) e una guida per ogni ruolo, dentro la piattaforma.
-
-## Chi fa che cosa
-
-Ogni persona vede solo le sezioni che le servono. Un docente può essere abilitato anche come studente, con lo stesso account.
+Un docente può essere anche studente, con lo stesso account.
 
 | Attività | Studente | Docente | Revisore | Referente aziendale | Admin | Super Admin |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -246,15 +177,33 @@ Ogni persona vede solo le sezioni che le servono. Un docente può essere abilita
 | Preparare i modelli di attestato | | | | | ✓ | ✓ |
 | Gestire marchio, privacy e posta | | | | | | ✓ |
 
+</details>
+
 ## Domande frequenti
 
-**Devo installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. Per le aule LIVE si apre GoTo Meeting o Zoom in una nuova scheda.
+**Che cos’è un LMS?** È il sito dove si fa formazione: raccoglie i corsi, le persone iscritte, le presenze e gli attestati.
 
-**Posso studiare dal telefono?** Sì. Corsi, lezioni, quiz e aule funzionano anche da smartphone e tablet, con lo stesso account.
+**Per chi è?** Per enti di formazione e aziende che gestiscono la formazione finanziata, con presenze da documentare e attestati da rilasciare.
+
+**Bisogna installare qualcosa?** No, basta il browser, anche uno di qualche anno fa. Per le aule LIVE si apre GoTo Meeting o Zoom in una nuova scheda.
+
+**Posso usare i corsi che ho già?** Sì. Vanno bene pacchetti SCORM, video, PDF e testi.
+
+**Si collega ai programmi che uso già?** Sì. GoTo Meeting e Zoom per le aule, FirmaLOM per inviti e promemoria dedicati. Un gestionale può mandare i corsi LIVE già compilati.
+
+**Posso avere il mio logo e il mio indirizzo?** Sì. Ogni organizzazione ha il suo sito, separato dagli altri.
+
+**Quante persone possono studiare insieme?** Dipende dalla potenza che si sceglie, e si può aumentare quando serve.
+
+**Quanto costa?** Dipende da quante persone la usano nello stesso momento: il preventivo si fa su misura.
+
+<details>
+<summary><b>Usi già la piattaforma? Le risposte più cercate</b></summary>
+<br>
 
 **Un corso risulta «Da sbloccare».** Fa parte di un percorso in ordine. Sotto il titolo c’è scritto quale corso completare prima.
 
-**La lezione mostra «Ti facciamo entrare tra poco».** In quel momento studiano molte persone. Basta lasciare aperta la pagina: la lezione parte da sola.
+**La lezione mostra «Ti facciamo entrare tra poco».** In quel momento studiano molte persone. Basta lasciare aperta la pagina: la lezione parte da sola. L’attesa non conta come studio.
 
 **Compare «Accesso già attivo».** L’account è aperto su un altro dispositivo. Si può chiudere quella sessione ed entrare da qui.
 
@@ -262,14 +211,22 @@ Ogni persona vede solo le sezioni che le servono. Un docente può essere abilita
 
 **Non vedo un video.** Forse arriva da un altro sito e non hai accettato i cookie. Il pulsante al posto del video spiega come mostrarlo.
 
-**È la prima volta che entro.** Parte un tour di un minuto. Se lo salti, lo ritrovi nella guida con **Rivedi il tour**.
+**Vorrei rifare il tour.** Lo ritrovi nella guida, con **Rivedi il tour**.
 
 **Ho dimenticato la password.** Nella pagina di accesso c’è **Password dimenticata?**: arriva un’e-mail con il collegamento per sceglierne una nuova.
 
 **Come si controlla un attestato?** Si inquadra il codice QR con il telefono: si apre una pagina che dice se è valido.
 
+</details>
+
+## Chi c’è dietro
+
+Sono **Simone Galliani**, founder di ClasseOnline. Se vuoi vedere tutto con calma c’è la presentazione, in PDF.
+
+<p>
+<a href="Presentazione-ClasseOnline.pdf"><img src="immagini/bottone-presentazione.webp" alt="Guarda la presentazione in PDF" width="262"></a>
+</p>
+
 ---
 
-Questa pagina racconta che cosa fa la piattaforma, aggiornata a dicembre 2026. Il codice non è pubblico.
-
-© 2026 Classe Online. Tutti i diritti riservati.
+<sub>© 2027 ClasseOnline. Tutti i diritti riservati. Questa pagina presenta la piattaforma: il codice non è pubblico.</sub>
