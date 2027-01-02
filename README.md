@@ -33,7 +33,7 @@ Le informazioni si scrivono una volta sola. Poi vanno avanti da sole, dalla prim
 </p>
 
 - **Pronta per la rendicontazione.** Ogni corso può avere il suo fondo o la sua autorizzazione. I registri riportano ingressi, uscite e minuti, arrotondati per difetto.
-- **Servizi esterni con un interruttore.** GoTo Meeting, Zoom e FirmaLOM si accendono solo quando servono.
+- **Servizi esterni con un interruttore.** GoTo Meeting e Zoom si accendono solo quando servono.
 - **Corsi dal gestionale.** Un gestionale può mandare i corsi LIVE già compilati: arrivano in bozza, si rivedono e si creano.
 - **Nomi e indirizzi in ordine.** Maiuscole, spazi ed e-mail si sistemano da soli. Le righe sbagliate sono indicate una per una.
 - **Senza doppioni.** Se un passaggio si ferma si riprende da lì.
@@ -207,7 +207,7 @@ Un docente può essere anche studente, con lo stesso account.
 
 **Devo avere GoTo Meeting o Zoom per le lezioni in diretta?** No. C’è anche l’aula video di ClasseOnline, che si apre dentro la piattaforma. È un servizio aggiuntivo, con costi separati.
 
-**Si collega ai programmi che uso già?** Sì. GoTo Meeting e Zoom per le aule, FirmaLOM per inviti e promemoria dedicati. Un gestionale può mandare i corsi LIVE già compilati.
+**Si collega ai programmi che uso già?** Sì. GoTo Meeting e Zoom per le aule. Un gestionale può mandare i corsi LIVE già compilati.
 
 **Posso avere il mio logo e il mio indirizzo?** Sì. Ogni organizzazione ha il suo sito, separato dagli altri.
 
