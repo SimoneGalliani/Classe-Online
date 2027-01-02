@@ -115,6 +115,7 @@ La lezione si apre nella stessa pagina del corso, con il tuo logo. Nessun progra
 
 - **Tutto in una pagina.** Webcam, schermo condiviso, chat e mani alzate, dal computer e dal telefono.
 - **Si comincia con il docente.** Chi arriva prima aspetta ed entra da solo.
+- **Si entra anche dall’ufficio.** Se la rete dell’azienda blocca le videochiamate, l’aula passa dalla stessa strada dei siti web.
 - **Il registro è pronto a fine lezione.** Entrata, uscita e minuti di ognuno, senza abbinare nomi.
 - **Un servizio in più, solo se serve.** L’aula video si aggiunge alla piattaforma e ha costi separati. Si usa al posto di GoTo Meeting e Zoom, oppure insieme a loro.
 
